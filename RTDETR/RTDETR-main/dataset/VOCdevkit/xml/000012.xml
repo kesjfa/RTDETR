@@ -1,0 +1,1 @@
+<annotation verified="yes"><folder>images</folder><filename>000012.jpg</filename><object><name>0</name><pose>Unspecified</pose><truncated>0</truncated><difficult>0</difficult><bndbox><xmin>136</xmin><ymin>100</ymin><xmax>161</xmax><ymax>169</ymax></bndbox></object></annotation>
